@@ -1,0 +1,22 @@
+{
+  "status": "done",
+  "pages": 3,
+  "chunks": 3,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "early materialization", "zh": "提前物化"},
+    {"en": "priority queue", "zh": "优先队列"},
+    {"en": "two-way merge sort", "zh": "两路归并排序"},
+    {"en": "double buffering", "zh": "双缓冲"},
+    {"en": "code specialization", "zh": "代码特化"},
+    {"en": "suffix truncation", "zh": "后缀截断"},
+    {"en": "key normalization", "zh": "键归一化"},
+    {"en": "prefix key scan", "zh": "前缀键扫描"},
+    {"en": "external hashing aggregate", "zh": "外部哈希聚合"},
+    {"en": "ReHash", "zh": "重哈希（ReHash）"}
+  ],
+  "issues": [
+    "原文第 2 页 K 路归并趟数说明的括号 “(one for the sorting phase and … for the merge phase.” 缺右括号，疑为原文排版笔误，译文已补全右括号",
+    "本篇无图形候选，正文为纯文字，未使用截图"
+  ]
+}

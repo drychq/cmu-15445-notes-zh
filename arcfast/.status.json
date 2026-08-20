@@ -1,0 +1,32 @@
+{
+  "status": "done",
+  "pages": 16,
+  "chunks": 16,
+  "images_used": 17,
+  "new_terms": [
+    {"en": "demand paging", "zh": "按需调页"},
+    {"en": "hit ratio / hit rate", "zh": "命中率"},
+    {"en": "miss rate", "zh": "未命中率"},
+    {"en": "fixed replacement policy", "zh": "固定替换策略"},
+    {"en": "empirically universal", "zh": "经验上通用"},
+    {"en": "scan-resistant", "zh": "抗扫描的（抗扫描性）"},
+    {"en": "cache directory", "zh": "缓存目录"},
+    {"en": "learning rule", "zh": "学习规则"},
+    {"en": "learning rate", "zh": "学习率"},
+    {"en": "adaptation parameter", "zh": "自适应参数"},
+    {"en": "target size", "zh": "目标大小"},
+    {"en": "temporal locality", "zh": "时间局部性"},
+    {"en": "Independent Reference Model (IRM)", "zh": "独立引用模型（IRM）"},
+    {"en": "LRU Stack Depth Distribution (SDD)", "zh": "LRU 栈深度分布（SDD）"},
+    {"en": "Correlated Information Period (CIP)", "zh": "相关信息周期（CIP）"},
+    {"en": "shadow cache", "zh": "影子缓存"},
+    {"en": "exponential smoothing", "zh": "指数平滑"},
+    {"en": "cold start", "zh": "冷启动"}
+  ],
+  "issues": [
+    "参考文献整节按论文类规则保留英文原文（blockquote 列表形式），qa_check 的未翻译英文段检查因此通过，属有意为之",
+    "原文尾注（Endnotes）1–3 转为 Markdown 脚注 [^1][^2][^3]，定义置于「尾注」一节，渲染器可能将其显示在文档最末",
+    "表 III（简单三列表）按规则译为 Markdown 表格而非裁图；表 I/II/IV–VIII 因含跨列表头或加框单元格而裁图",
+    "提取文本 page-NN.txt 中数字与数学符号大面积乱码，全部数值与公式均以 PDF 渲染页视觉内容为准逐一核对"
+  ]
+}

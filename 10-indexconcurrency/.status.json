@@ -1,0 +1,26 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "worker", "zh": "工作者"},
+    {"en": "critical section", "zh": "临界区"},
+    {"en": "mutex", "zh": "互斥锁"},
+    {"en": "spin latch", "zh": "自旋闩锁"},
+    {"en": "test-and-set (TAS)", "zh": "测试并设置（TAS）"},
+    {"en": "compare-and-swap (CAS)", "zh": "比较并交换（CAS）"},
+    {"en": "atomic instruction", "zh": "原子指令"},
+    {"en": "reader-writer latch", "zh": "读写闩锁"},
+    {"en": "futex", "zh": "futex（快速用户态互斥锁，保留英文）"},
+    {"en": "contention", "zh": "争用"},
+    {"en": "starvation", "zh": "饥饿"},
+    {"en": "latch-free", "zh": "无闩锁"},
+    {"en": "exclusive / shared latch", "zh": "排他 / 共享闩锁"},
+    {"en": "no-wait mode", "zh": "「不等待」（no-wait）模式"}
+  ],
+  "issues": [
+    "原文 P5 叶节点扫描一节把闩锁写作 exclusive locks，按原文直译为「排他锁」，未替原文改口径",
+    "原文 P2 test-and-set 括号未闭合、P3 shoud 拼写错误，译文按原意补全语义；提取文本 std::shared mutex 缺下划线，已按 PDF 视觉转录为 std::shared_mutex"
+  ]
+}

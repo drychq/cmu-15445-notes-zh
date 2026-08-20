@@ -1,0 +1,28 @@
+{
+  "status": "done",
+  "pages": 6,
+  "chunks": 6,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "flat file", "zh": "平面文件"},
+    {"en": "strawman", "zh": "稻草人方案"},
+    {"en": "entity", "zh": "实体"},
+    {"en": "data model", "zh": "数据模型"},
+    {"en": "data independence", "zh": "数据独立性"},
+    {"en": "n-ary relation", "zh": "n 元关系"},
+    {"en": "identity column", "zh": "标识列"},
+    {"en": "data manipulation language (DML)", "zh": "数据操纵语言"},
+    {"en": "procedural / declarative", "zh": "过程式 / 声明式"},
+    {"en": "bag", "zh": "多重集（bag）"},
+    {"en": "union / intersection / difference / product", "zh": "并 / 交 / 差 / 积（关系代数运算）"},
+    {"en": "conjunction / disjunction", "zh": "合取 / 析取"},
+    {"en": "nearest-neighbor (NN) search", "zh": "最近邻搜索"},
+    {"en": "embedding", "zh": "嵌入"}
+  ],
+  "issues": [
+    "两个自动图形候选（p01-cand1/2）均为代码块，按规则转录为围栏代码，未用图",
+    "关系代数下标以花括号约定书写并置于行内代码中，如 `σ_{b_id=102}(R ⋈ S)`（原 PDF 为真下标排版）",
+    "p4 Union 的 SQL 原文即为 UNION ALL（非 UNION），按原样保留",
+    "p6 原文 'flat flie' 为拼写笔误，按 flat file 译出"
+  ]
+}

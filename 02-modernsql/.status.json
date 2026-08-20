@@ -1,0 +1,23 @@
+{
+  "status": "done",
+  "pages": 9,
+  "chunks": 8,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "declarative language", "zh": "声明式语言"},
+    {"en": "imperative language", "zh": "命令式语言"},
+    {"en": "bag", "zh": "包（bag）"},
+    {"en": "Data Manipulation Language (DML)", "zh": "数据操纵语言"},
+    {"en": "Data Definition Language (DDL)", "zh": "数据定义语言"},
+    {"en": "Data Control Language (DCL)", "zh": "数据控制语言"},
+    {"en": "grouping sets", "zh": "分组集"},
+    {"en": "lateral join", "zh": "侧向连接"},
+    {"en": "output redirection", "zh": "输出重定向"},
+    {"en": "Turing-complete", "zh": "图灵完备"}
+  ],
+  "issues": [
+    "p5 输出重定向一节原文笔误 “the same number of columns ... as the target table”（应指与查询输出一致），译文按原意翻译并加译注，建议人工复核",
+    "30 个图形候选经核对全部是 SQL 代码框底纹/边框，无真正图表，故全部逐字转录为围栏代码块，未使用任何图片（images/ 未创建）；图 1（示例数据库 schema）也是代码框，按代码块转录并保留图注",
+    "p8–p9 跨页的递归 CTE 代码块在译文中合并为单个代码块；代码缩进以 pdftotext -layout 与高分辨率候选截图逐字校准"
+  ]
+}

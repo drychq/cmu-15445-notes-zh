@@ -1,0 +1,24 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "normalization theory", "zh": "规范化理论"},
+    {"en": "equijoin", "zh": "等值连接"},
+    {"en": "worst-case optimal join", "zh": "最坏情况最优连接"},
+    {"en": "outer table / inner table", "zh": "外表 / 内表"},
+    {"en": "base table", "zh": "基表"},
+    {"en": "natural join", "zh": "自然连接"},
+    {"en": "cross product", "zh": "叉积"},
+    {"en": "sideways information passing", "zh": "旁路信息传递"},
+    {"en": "recursive partitioning", "zh": "递归分区"},
+    {"en": "Grace hash join / partitioned hash join", "zh": "Grace 哈希连接 / 分区哈希连接"},
+    {"en": "hybrid hash join", "zh": "混合哈希连接"}
+  ],
+  "issues": [
+    "原文 Figure 1 图注的数值代入式缺一个闭合 ⌉（如 ⌈log_{99}⌈1000/100⌉)），系原 PDF 排版笔误，已按 PDF 视觉内容原样转录，未擅自补全",
+    "两个自动裁图候选（p02 灰色假设框、p04 结论代价表）均为纯文字/公式内容，分别转录为引用块与 Markdown 表格，全文未用图片，images/ 为空",
+    "续用前人 chunk-01~04：逐页对照 PDF 抽查无误；仅补齐各 chunk 末尾空行（避免拼接粘连）并补写 chunk-04 缺失的第 6 节结论（表格+图注）"
+  ]
+}

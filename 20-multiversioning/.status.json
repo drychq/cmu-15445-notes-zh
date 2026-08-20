@@ -1,0 +1,32 @@
+{
+  "status": "done",
+  "pages": 4,
+  "chunks": 4,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "secondary index", "zh": "二级索引"},
+    {"en": "time-travel query", "zh": "时间旅行查询"},
+    {"en": "time-travel storage", "zh": "时间旅行存储"},
+    {"en": "delta storage", "zh": "差分存储"},
+    {"en": "oldest-to-newest (O2N)", "zh": "从旧到新（O2N）"},
+    {"en": "newest-to-oldest (N2O)", "zh": "从新到旧（N2O）"},
+    {"en": "background vacuuming", "zh": "后台清理"},
+    {"en": "cooperative cleaning", "zh": "协作清理"},
+    {"en": "indirection layer", "zh": "间接层"},
+    {"en": "logical pointer / physical pointer", "zh": "逻辑指针 / 物理指针"},
+    {"en": "read/write set", "zh": "读/写集"},
+    {"en": "first writer wins", "zh": "先写者胜"},
+    {"en": "write-write conflict", "zh": "写-写冲突"},
+    {"en": "deleted flag", "zh": "删除标志"},
+    {"en": "tombstone tuple", "zh": "墓碑元组"},
+    {"en": "private workspace", "zh": "私有工作区"},
+    {"en": "transaction status table", "zh": "事务状态表"},
+    {"en": "versioned storage", "zh": "版本化存储"},
+    {"en": "MVCC duplicate key problem", "zh": "MVCC 重复键问题"}
+  ],
+  "issues": [
+    "原文 p3 末段有笔误（Imaging→Imagine、requires and update→an update），已按语义翻译",
+    "原文 p4 'If a tuple is a deleted' 为笔误，已按语义翻译",
+    "p1 列表第 1 条括注（Note: Do not do this!）为原文自带的告诫，照实保留为（注：不要这样做！）"
+  ]
+}

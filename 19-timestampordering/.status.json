@@ -1,0 +1,26 @@
+{
+  "status": "done",
+  "pages": 4,
+  "chunks": 4,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "private workspace", "zh": "私有工作区"},
+    {"en": "read set / write set", "zh": "读集合 / 写集合"},
+    {"en": "forward validation / backward validation", "zh": "前向验证 / 后向验证"},
+    {"en": "phantom problem", "zh": "幻读问题"},
+    {"en": "predicate locking", "zh": "谓词锁"},
+    {"en": "precision locking", "zh": "精确锁"},
+    {"en": "index locking", "zh": "索引锁"},
+    {"en": "key-value lock", "zh": "键值锁"},
+    {"en": "gap lock", "zh": "间隙锁"},
+    {"en": "key-range lock", "zh": "键范围锁"},
+    {"en": "hierarchical locking", "zh": "层次锁"},
+    {"en": "anomaly", "zh": "异常"}
+  ],
+  "issues": [
+    "全篇纯文字，无图表，未用任何裁图；fig-candidates 为空与人工逐页核对结果一致",
+    "PDF 中下划线强调（optimistic、unique、best）Markdown 无下划线语法，统一转为加粗；only 加粗、before 斜体按原样保留",
+    "原文个别笔误（multitple、apporach、'consists the commit protocol'）按其明显本意翻译，未在译文中标注",
+    "页 2 验证条件中的 (slide 16/17/20) 为讲义幻灯片引用，原样保留"
+  ]
+}

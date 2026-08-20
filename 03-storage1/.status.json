@@ -1,0 +1,29 @@
+{
+  "status": "done",
+  "pages": 6,
+  "chunks": 5,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "volatile / non-volatile", "zh": "易失性 / 非易失性"},
+    {"en": "byte-addressable", "zh": "字节寻址"},
+    {"en": "block/page addressable", "zh": "块 / 页寻址"},
+    {"en": "random access / sequential access", "zh": "随机访问 / 顺序访问"},
+    {"en": "directory page", "zh": "目录页"},
+    {"en": "execution engine", "zh": "执行引擎"},
+    {"en": "storage manager", "zh": "存储管理器"},
+    {"en": "self-contained", "zh": "自包含"},
+    {"en": "tuple-oriented", "zh": "面向元组"},
+    {"en": "index-oriented", "zh": "面向索引"},
+    {"en": "slot array", "zh": "槽数组"},
+    {"en": "record identifier", "zh": "记录标识符"},
+    {"en": "word aligned", "zh": "字对齐"},
+    {"en": "external value storage", "zh": "外部值存储"},
+    {"en": "fixed-point decimal", "zh": "定点小数"},
+    {"en": "page fault", "zh": "缺页错误"}
+  ],
+  "issues": [
+    "原文 p.3 页大小处印作「(¿= 1MB)」，系 LaTeX OT1 编码将 >= 误排为 ¿= 的排版缺陷，按语义译为「≥ 1 MB」，建议人工确认",
+    "原文若干笔误（magnitute、tent to、Tells the OS know、Slotted Pages 条目中 which are special pages 的主谓不一致等）按正确语义翻译，未保留错拼",
+    "第 9 节 index-oriented 与 GLOSSARY 中 index-organized（索引组织）为近义术语，本篇按原文措辞译作「面向索引」，供主控代理合并术语时裁定"
+  ]
+}

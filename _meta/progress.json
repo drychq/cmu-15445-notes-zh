@@ -1,0 +1,154 @@
+{
+  "files": {
+    "01-relationalmodel": {
+      "pdf": "notes/01-relationalmodel.pdf",
+      "pages": 6,
+      "status": "done",
+      "review": "pending"
+    },
+    "02-modernsql": {
+      "pdf": "notes/02-modernsql.pdf",
+      "pages": 9,
+      "status": "done",
+      "review": "pending"
+    },
+    "03-storage1": {
+      "pdf": "notes/03-storage1.pdf",
+      "pages": 6,
+      "status": "done",
+      "review": "pending"
+    },
+    "04-bufferpool": {
+      "pdf": "notes/04-bufferpool.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "05-storage2": {
+      "pdf": "notes/05-storage2.pdf",
+      "pages": 3,
+      "status": "done",
+      "review": "pending"
+    },
+    "06-storage3": {
+      "pdf": "notes/06-storage3.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "07-hashtables": {
+      "pdf": "notes/07-hashtables.pdf",
+      "pages": 4,
+      "status": "done",
+      "review": "pending"
+    },
+    "08-indexes1": {
+      "pdf": "notes/08-indexes1.pdf",
+      "pages": 7,
+      "status": "done",
+      "review": "pending"
+    },
+    "09-indexes2": {
+      "pdf": "notes/09-indexes2.pdf",
+      "pages": 7,
+      "status": "done",
+      "review": "pending"
+    },
+    "10-indexconcurrency": {
+      "pdf": "notes/10-indexconcurrency.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "11-sorting": {
+      "pdf": "notes/11-sorting.pdf",
+      "pages": 3,
+      "status": "done",
+      "review": "pending"
+    },
+    "12-joins": {
+      "pdf": "notes/12-joins.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "13-queryexecution1": {
+      "pdf": "notes/13-queryexecution1.pdf",
+      "pages": 7,
+      "status": "done",
+      "review": "pending"
+    },
+    "14-queryexecution2": {
+      "pdf": "notes/14-queryexecution2.pdf",
+      "pages": 6,
+      "status": "done",
+      "review": "pending"
+    },
+    "15-optimization1": {
+      "pdf": "notes/15-optimization1.pdf",
+      "pages": 8,
+      "status": "done",
+      "review": "pending"
+    },
+    "16-optimization2": {
+      "pdf": "notes/16-optimization2.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "17-concurrencycontrol": {
+      "pdf": "notes/17-concurrencycontrol.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "18-twophaselocking": {
+      "pdf": "notes/18-twophaselocking.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "19-timestampordering": {
+      "pdf": "notes/19-timestampordering.pdf",
+      "pages": 4,
+      "status": "done",
+      "review": "pending"
+    },
+    "20-multiversioning": {
+      "pdf": "notes/20-multiversioning.pdf",
+      "pages": 4,
+      "status": "done",
+      "review": "pending"
+    },
+    "21-logging": {
+      "pdf": "notes/21-logging.pdf",
+      "pages": 7,
+      "status": "done",
+      "review": "pending"
+    },
+    "22-recovery": {
+      "pdf": "notes/22-recovery.pdf",
+      "pages": 6,
+      "status": "done",
+      "review": "pending"
+    },
+    "23-distributed1": {
+      "pdf": "notes/23-distributed1.pdf",
+      "pages": 5,
+      "status": "done",
+      "review": "pending"
+    },
+    "24-distributed2": {
+      "pdf": "notes/24-distributed2.pdf",
+      "pages": 4,
+      "status": "done",
+      "review": "pending"
+    },
+    "arcfast": {
+      "pdf": "notes/arcfast.pdf",
+      "pages": 16,
+      "status": "done",
+      "review": "pending"
+    }
+  }
+}

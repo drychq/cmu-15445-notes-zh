@@ -1,0 +1,28 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 7,
+  "new_terms": [
+    {"en": "generative / bottom-up optimization", "zh": "生成式 / 自底向上优化"},
+    {"en": "transformation / top-down optimization", "zh": "变换式 / 自顶向下优化"},
+    {"en": "left-deep tree", "zh": "左深树"},
+    {"en": "transformation rule / implementation rule", "zh": "变换规则 / 实现规则"},
+    {"en": "memoization", "zh": "记忆化"},
+    {"en": "enforcer", "zh": "强制算子（enforcer）"},
+    {"en": "equi-width histogram", "zh": "等宽直方图"},
+    {"en": "equi-depth histogram", "zh": "等深直方图"},
+    {"en": "end-biased histogram", "zh": "端偏置直方图"},
+    {"en": "sketch", "zh": "概要（sketch）"},
+    {"en": "sampling", "zh": "采样"},
+    {"en": "catalog", "zh": "系统目录（catalog）"},
+    {"en": "selection cardinality", "zh": "选择基数"},
+    {"en": "heavy hitter", "zh": "高频项（heavy hitter）"},
+    {"en": "containment principle", "zh": "包含原则"},
+    {"en": "correlated attributes", "zh": "相关属性"}
+  ],
+  "issues": [
+    "原文浮动图 1-4 排版在页 2/页 3 顶部，译文按引用段落就近放置（仍保持图序 1-7 递增），未按物理页位插入",
+    "SC(A,R)、N_R/V(A,R)、连接基数公式 (N_R × N_S)/max(V(A,S),V(A,R)) 按任务要求以行内代码转录，未裁图"
+  ]
+}

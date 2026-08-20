@@ -1,0 +1,32 @@
+{
+  "status": "done",
+  "pages": 7,
+  "chunks": 6,
+  "images_used": 3,
+  "new_terms": [
+    {"en": "range scan", "zh": "范围扫描"},
+    {"en": "partial key lookup", "zh": "部分键查找"},
+    {"en": "fanout", "zh": "扇出"},
+    {"en": "m-way search tree", "zh": "m 路搜索树"},
+    {"en": "sibling pointer", "zh": "兄弟指针"},
+    {"en": "guide post / signpost", "zh": "路标"},
+    {"en": "composite index", "zh": "复合索引"},
+    {"en": "unclustered index", "zh": "非聚簇索引"},
+    {"en": "point query", "zh": "点查询"},
+    {"en": "merge threshold", "zh": "合并阈值"},
+    {"en": "intra-node search", "zh": "节点内搜索"},
+    {"en": "interpolation search", "zh": "插值搜索"},
+    {"en": "prefix compression", "zh": "前缀压缩"},
+    {"en": "deduplication", "zh": "去重"},
+    {"en": "suffix truncation", "zh": "后缀截断"},
+    {"en": "pointer swizzling", "zh": "指针混写（swizzling）"},
+    {"en": "bulk insert", "zh": "批量插入"}
+  ],
+  "issues": [
+    "第 5 页二分搜索复杂度按 PDF 原样保留为 O(ln(n))（通常应写作 O(log n)），可人工复核",
+    "第 1 页半满条件按 PDF 渲染逐字转录为 m/2 − 1 ≤ num of keys ≤ m − 1（无取整符号）",
+    "第 1 页 record ID 段 'usually the primary key' 的修饰对象在原文即含糊，译文保持字面「通常为主键」",
+    "fig-candidates/p03-cand1.png 实为 SELECT 语句代码块截图，已按规则改用 SQL 代码块转录，未用作图片",
+    "提取文本中的 'Bω-Tree' 经 PDF 目视核对实为 Bϵ-Tree，译文按 Bϵ-Tree 处理"
+  ]
+}

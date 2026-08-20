@@ -1,0 +1,38 @@
+{
+  "status": "done",
+  "pages": 7,
+  "chunks": 6,
+  "images_used": 7,
+  "new_terms": [
+    {"en": "set membership query", "zh": "集合成员查询"},
+    {"en": "false positive / false negative", "zh": "假阳性 / 假阴性"},
+    {"en": "counting Bloom filter", "zh": "计数布隆过滤器"},
+    {"en": "cuckoo filter", "zh": "布谷鸟过滤器"},
+    {"en": "fingerprint", "zh": "指纹"},
+    {"en": "succinct range filter", "zh": "简洁范围过滤器"},
+    {"en": "locality of reference", "zh": "引用局部性"},
+    {"en": "span (trie)", "zh": "跨度"},
+    {"en": "horizontal / vertical compression", "zh": "水平压缩 / 垂直压缩"},
+    {"en": "keyword search", "zh": "关键词搜索"},
+    {"en": "term", "zh": "词项"},
+    {"en": "posting list", "zh": "倒排列表（posting list）"},
+    {"en": "finite state transducer", "zh": "有限状态转换器"},
+    {"en": "Generalized Inverted Index", "zh": "通用倒排索引"},
+    {"en": "pending list", "zh": "待处理列表（pending list）"},
+    {"en": "pre-aggregation", "zh": "预聚合"},
+    {"en": "tokenizer", "zh": "分词器"},
+    {"en": "n-gram", "zh": "n-gram（保留英文）"},
+    {"en": "vector index", "zh": "向量索引"},
+    {"en": "centroid", "zh": "质心"},
+    {"en": "quantization", "zh": "量化"},
+    {"en": "partial index", "zh": "部分索引"},
+    {"en": "index include columns", "zh": "索引包含列"},
+    {"en": "index-only query", "zh": "仅索引查询"}
+  ],
+  "issues": [
+    "前人裁好的 7 张图逐一对照整页渲染核验，全部完整可用并已全部引用；p06-vector-indexes.png 即前人计划中的 Figure 7 合并裁剪（含 (a)/(b) 子图注、不含主图注），实际位于第 6 页页首而非第 7 页，第 7 页纯文本无图，无需补裁",
+    "浮动图未按页首物理位置排版，而是放在首次引用段落之后（沿用 08 讲成例）；图 4、图 5、图 6 无正文显式引用，保持原文位置（第 4 节导语后、Compression 小节前；第 5 节导语后）",
+    "原文笔误按正确含义翻译：p1 'akey'（a key）、p3 'hve'（have）、p7 'nly'（only）与 'queries The' 缺句号；p5 'compression techniques such as delta compression, and bit-packing' 一句缺谓语，译文按「可以使用……压缩技术」补足语义",
+    "p6 示例查询 'hip-hop groups with songs about slinging' 保留英文原文并加括号中文释义（slinging 为贩毒俚语）"
+  ]
+}

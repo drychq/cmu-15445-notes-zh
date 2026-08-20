@@ -1,0 +1,35 @@
+{
+  "status": "done",
+  "pages": 6,
+  "chunks": 6,
+  "images_used": 6,
+  "new_terms": [
+    {"en": "process model", "zh": "进程模型"},
+    {"en": "process per worker", "zh": "每工作者一进程"},
+    {"en": "thread per worker", "zh": "每工作者一线程"},
+    {"en": "dispatcher", "zh": "分发器"},
+    {"en": "embedded DBMS", "zh": "嵌入式 DBMS"},
+    {"en": "interconnect", "zh": "互连网络"},
+    {"en": "inter-query parallelism", "zh": "查询间并行"},
+    {"en": "intra-query parallelism", "zh": "查询内并行"},
+    {"en": "intra-operator parallelism (horizontal)", "zh": "算子内并行（水平）"},
+    {"en": "inter-operator parallelism (vertical)", "zh": "算子间并行（垂直）"},
+    {"en": "bushy parallelism", "zh": "茂密并行"},
+    {"en": "plan fragment", "zh": "计划片段"},
+    {"en": "exchange operator", "zh": "交换算子"},
+    {"en": "gather / distribute / repartition", "zh": "收集 / 分发 / 重分区（exchange 算子类型）"},
+    {"en": "pipelined parallelism", "zh": "流水线并行"},
+    {"en": "stream processing system", "zh": "流处理系统"},
+    {"en": "producer/consumer paradigm", "zh": "生产者/消费者范式"},
+    {"en": "I/O parallelism", "zh": "I/O 并行"},
+    {"en": "multi-disk parallelism", "zh": "多磁盘并行"},
+    {"en": "database partitioning", "zh": "数据库分区"},
+    {"en": "logical partitioning", "zh": "逻辑分区"},
+    {"en": "storage appliance", "zh": "存储一体机"}
+  ],
+  "issues": [
+    "图 6 图注原文为 “a 4-way JOIN on three tables”，但所配 SQL 连接 A、B、C、D 四张表（3 个 JOIN），疑为原文笔误；译文按原文直译“在三张表上执行一个 4 路 JOIN”，需人工复核",
+    "原文若干笔误（Figure 4 图注 “operated on a by a distinct worker”、正文 “it can manage it own scheduling”、“the DBMS take inputs”）均按其显然本意翻译",
+    "图 2、图 3 在原 PDF 中作为浮动图排在第 3 页顶部（打断了 Embedded DBMS 段落），译文按引用位置分别放在各自小节的引用段落之后"
+  ]
+}

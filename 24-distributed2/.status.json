@@ -1,0 +1,31 @@
+{
+  "status": "done",
+  "pages": 4,
+  "chunks": 4,
+  "images_used": 1,
+  "new_terms": [
+    {"en": "atomic commit protocol", "zh": "原子提交协议"},
+    {"en": "Resource Manager (RM)", "zh": "资源管理器（RM）"},
+    {"en": "liveness", "zh": "活性"},
+    {"en": "blocking protocol", "zh": "阻塞式协议"},
+    {"en": "proposer / acceptor", "zh": "提议者 / 接受者（Paxos 角色）"},
+    {"en": "Multi-Paxos", "zh": "Multi-Paxos（协议名，保留英文）"},
+    {"en": "logical timestamp", "zh": "逻辑时间戳"},
+    {"en": "exponential backoff", "zh": "指数退避"},
+    {"en": "dueling proposers", "zh": "提议者对决"},
+    {"en": "Early Prepare Voting", "zh": "提前准备投票"},
+    {"en": "Early Acknowledgement after Prepare", "zh": "准备后提前确认"},
+    {"en": "CAP Theorem", "zh": "CAP 定理"},
+    {"en": "PACELC Theorem", "zh": "PACELC 定理"},
+    {"en": "linearizability", "zh": "线性一致性"},
+    {"en": "availability", "zh": "可用性"},
+    {"en": "partition tolerance", "zh": "分区容错性"},
+    {"en": "broadcast join", "zh": "广播连接"},
+    {"en": "shuffle join", "zh": "洗牌连接"},
+    {"en": "shuffle operator", "zh": "洗牌算子"},
+    {"en": "semi-join filter", "zh": "半连接过滤器"}
+  ],
+  "issues": [
+    "本 PDF 全文仅含 1 幅图（图 1 原子提交状态机，已裁用）；2PC 消息时序与 Paxos 流程在讲义中只有文字描述、无图示，故无额外裁图"
+  ]
+}

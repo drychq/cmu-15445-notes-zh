@@ -1,0 +1,30 @@
+{
+  "status": "done",
+  "pages": 7,
+  "chunks": 7,
+  "images_used": 7,
+  "new_terms": [
+    {"en": "processing model", "zh": "处理模型"},
+    {"en": "control flow / data flow", "zh": "控制流 / 数据流"},
+    {"en": "top-to-bottom (pull) / bottom-to-top (push)", "zh": "从上到下（拉取）/ 从下到上（推送）"},
+    {"en": "multi-index scan", "zh": "多索引扫描"},
+    {"en": "buffer pool bypass", "zh": "缓冲池旁路"},
+    {"en": "heap clustering", "zh": "堆聚簇"},
+    {"en": "result caching / materialized view", "zh": "结果缓存 / 物化视图"},
+    {"en": "approximate query", "zh": "近似查询"},
+    {"en": "lossy / lossless data skipping", "zh": "有损 / 无损数据跳过"},
+    {"en": "zone map", "zh": "Zone Map（区域映射）"},
+    {"en": "modification query", "zh": "修改查询"},
+    {"en": "Halloween Problem", "zh": "万圣节问题"},
+    {"en": "expression tree", "zh": "表达式树"},
+    {"en": "context handle", "zh": "上下文句柄"},
+    {"en": "constant folding", "zh": "常量折叠"},
+    {"en": "subexpression elimination", "zh": "子表达式消除"}
+  ],
+  "issues": [
+    "p7 优化项标题原文作 \"Sub Expression limitation\"，按其描述应为 elimination（公共子表达式消除）之笔误，译文取「子表达式消除」并标注「原文如此」",
+    "p4 代码特化条目原文 \"Pre compiling functions ahead of time (JIT)\" 将 AOT 与 JIT 混写，按原文直译保留",
+    "p2 图 1 图注原文语法糊：称连接算子 \"is an access method that loops over the relation R\"（实际应指其子节点访问方法），已按原文直译",
+    "p3 顶部被分页截断的物化模型 OLTP/OLAP 段落已并回完整段，图 2 顺移至该段之后（原 PDF 中浮动图插在句中）"
+  ]
+}

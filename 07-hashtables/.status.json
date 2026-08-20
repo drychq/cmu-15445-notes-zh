@@ -1,0 +1,23 @@
+{
+  "status": "done",
+  "pages": 4,
+  "chunks": 4,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "associative array", "zh": "关联数组"},
+    {"en": "collision", "zh": "冲突"},
+    {"en": "bucket", "zh": "桶"},
+    {"en": "slot", "zh": "槽"},
+    {"en": "load factor", "zh": "负载因子"},
+    {"en": "primary clustering", "zh": "一次聚集"},
+    {"en": "tombstone", "zh": "墓碑"},
+    {"en": "split pointer", "zh": "分裂指针"},
+    {"en": "global depth", "zh": "全局深度"},
+    {"en": "local depth", "zh": "局部深度"},
+    {"en": "seed", "zh": "种子"}
+  ],
+  "issues": [
+    "primary clustering 依数据结构教材惯例译作「一次聚集」，如偏好「主聚集」可全局替换",
+    "5.3 收缩一段 'the highest bucket below the split pointer' 原文略含糊，按「分裂指针之下编号最高的桶」直译，可人工复核"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "HTAP (Hybrid Transaction + Analytical Processing)", "zh": "混合事务与分析处理（HTAP）"},
+    {"en": "N-Ary Storage Model (NSM)", "zh": "N 元存储模型（NSM）"},
+    {"en": "Decomposition Storage Model (DSM)", "zh": "分解存储模型（DSM）"},
+    {"en": "Partition Attributes Across (PAX)", "zh": "属性跨页分区（PAX）"},
+    {"en": "row group", "zh": "行组"},
+    {"en": "fixed-length offsets", "zh": "定长偏移"},
+    {"en": "embedded tuple ids", "zh": "内嵌元组 ID"},
+    {"en": "late materialization", "zh": "延迟物化"},
+    {"en": "lossless / lossy", "zh": "无损 / 有损"},
+    {"en": "naive compression", "zh": "朴素压缩"},
+    {"en": "run-length encoding (RLE)", "zh": "游程编码（RLE）"},
+    {"en": "bit-packing encoding", "zh": "位打包编码"},
+    {"en": "patching / mostly encoding", "zh": "补丁 / Mostly 编码"},
+    {"en": "bitmap encoding", "zh": "位图编码"},
+    {"en": "delta encoding", "zh": "差分编码"},
+    {"en": "dictionary encoding", "zh": "字典编码"},
+    {"en": "order-preserving encoding", "zh": "保序编码"},
+    {"en": "blind write", "zh": "盲写"}
+  ],
+  "issues": [
+    "原文笔误按原意译出：p1 'individal'（应为 individual）、p3 'ones that often provides'、p4 'data structures to for sparse data sets'",
+    "PAX 译名「属性跨页分区」为本篇自拟（原文含义为在页内对属性做垂直分区），建议人工复核",
+    "全篇纯文字，无图表，images_used 为 0（fig-candidates 检测结果亦为空）"
+  ]
+}

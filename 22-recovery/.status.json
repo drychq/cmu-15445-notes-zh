@@ -1,0 +1,23 @@
+{
+  "status": "done",
+  "pages": 6,
+  "chunks": 6,
+  "images_used": 4,
+  "new_terms": [
+    {"en": "crash recovery", "zh": "故障恢复"},
+    {"en": "Active Transaction Table (ATT)", "zh": "活跃事务表（ATT）"},
+    {"en": "Dirty Page Table (DPT)", "zh": "脏页表（DPT）"},
+    {"en": "MasterRecord", "zh": "主记录（MasterRecord，保留英文）"},
+    {"en": "pageLSN / flushedLSN / recLSN / lastLSN / prevLSN / undoNextLSN", "zh": "保留英文（LSN 字段名，首现处以定义句给出含义）"},
+    {"en": "non-fuzzy checkpoint", "zh": "非模糊检查点"},
+    {"en": "blocking checkpoint", "zh": "阻塞式检查点"},
+    {"en": "stable storage", "zh": "稳定存储"},
+    {"en": "repeating history", "zh": "重复历史"}
+  ],
+  "issues": [
+    "原文第 1 页 \"Section 2 shows a summary of these LSNs.\" 疑为笔误（实际指表 1），按原文直译为「第 2 节」，可人工复核",
+    "原文笔误（The is the same approach、that you the DBMS、transcation、committed or abort）按正确含义翻译，未保留错拼",
+    "图 2/图 3/图 4 在 PDF 中为浮动图，物理位置与所属小节错开（图 2 落在事务中止小节内、图 4 插在重做阶段条件列表中间）；译文按原页物理位置就近放在最近的段落边界，未拆分段落或列表",
+    "ARIES 全称首字母在原文以下划线强调，Markdown 无下划线语法，译文以粗体首字母代替；重做阶段条件列表末尾的 or 原文带下划线强调，译作粗体「或」"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "done",
+  "pages": 7,
+  "chunks": 7,
+  "images_used": 3,
+  "new_terms": [
+    {"en": "copy-on-write", "zh": "写时复制"},
+    {"en": "journal file", "zh": "journal 文件（回滚日志文件，保留英文）"},
+    {"en": "stable storage", "zh": "稳定存储"},
+    {"en": "Change Data Capture (CDC)", "zh": "变更数据捕获（CDC）"},
+    {"en": "physical logging", "zh": "物理日志"},
+    {"en": "logical logging", "zh": "逻辑日志"},
+    {"en": "physiological logging", "zh": "物理逻辑日志"},
+    {"en": "log pruning", "zh": "日志修剪"},
+    {"en": "blocking checkpoint", "zh": "阻塞式检查点"}
+  ],
+  "issues": [
+    "图 2 图注原文 'group fitting' 疑为讲义笔误（语义上应指合并多个影子页表的变更），已按字面译为「成组归并（group fitting）」并保留英文，建议人工复核",
+    "原文下划线强调（cannot/must/not required/before/all）在 Markdown 中以加粗呈现"
+  ]
+}

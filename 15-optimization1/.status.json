@@ -1,0 +1,30 @@
+{
+  "status": "done",
+  "pages": 8,
+  "chunks": 8,
+  "images_used": 6,
+  "new_terms": [
+    {"en": "query rewriting", "zh": "查询重写"},
+    {"en": "projection pushdown", "zh": "投影下推"},
+    {"en": "access path", "zh": "访问路径"},
+    {"en": "selection cardinality", "zh": "选择基数"},
+    {"en": "data uniformity", "zh": "数据均匀性"},
+    {"en": "sargable (Search Argument Able)", "zh": "sargable（保留英文，可用作搜索参数）"},
+    {"en": "wall-clock time", "zh": "墙钟时间"},
+    {"en": "generative / bottom-up", "zh": "生成式 / 自底向上"},
+    {"en": "transformation / top-down", "zh": "变换式 / 自顶向下"},
+    {"en": "left-deep tree", "zh": "左深树"},
+    {"en": "memoization", "zh": "记忆化"},
+    {"en": "binder", "zh": "绑定器（binder）"},
+    {"en": "system catalog", "zh": "系统目录"},
+    {"en": "de-correlate / flatten (subquery)", "zh": "去关联 / 展平（子查询）"},
+    {"en": "expression rewriting", "zh": "表达式重写"},
+    {"en": "impossible predicate", "zh": "不可能谓词"},
+    {"en": "merging predicates", "zh": "合并谓词"}
+  ],
+  "issues": [
+    "图 3 原文 caption 末句 'pass fewer elements into the filter' 疑为笔误（按语义应为 join），已按原文直译并加译注",
+    "图 6、图 8、图 9 为纯文本 SQL 框，按任务要求转录为 ```sql 代码块而非贴图；图 6 中红框高亮的关联谓词以括号注说明；对应候选 p07-cand1、p08-cand1、p08-cand2 未用图属预期",
+    "第 10 节末尾跨页句（p5 尾 'CockroachDB,' + p6 首 'Volcano'）已合并为同一列表项"
+  ]
+}

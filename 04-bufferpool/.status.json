@@ -1,0 +1,29 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 3,
+  "new_terms": [
+    {"en": "spatial control", "zh": "空间控制"},
+    {"en": "temporal control", "zh": "时间控制"},
+    {"en": "least recently used (LRU)", "zh": "最近最少使用（LRU）"},
+    {"en": "least-frequently used (LFU)", "zh": "最不经常使用（LFU）"},
+    {"en": "reference bit", "zh": "引用位"},
+    {"en": "clock hand", "zh": "时钟指针"},
+    {"en": "sequential flooding", "zh": "顺序泛洪"},
+    {"en": "ghost cache / ghost list", "zh": "幽灵缓存 / 幽灵列表"},
+    {"en": "thrashing", "zh": "抖动"},
+    {"en": "localization", "zh": "局部化"},
+    {"en": "priority hints", "zh": "优先级提示"},
+    {"en": "ARC (Adaptive Replacement Cache)", "zh": "自适应替换缓存（ARC）"},
+    {"en": "recency", "zh": "新近性"},
+    {"en": "background writing", "zh": "后台写入"},
+    {"en": "direct I/O", "zh": "直接 I/O"},
+    {"en": "TLB shootdown", "zh": "TLB 击落"}
+  ],
+  "issues": [
+    "原文两处笔误按正确含义翻译：p3 \"The are some solutions\"（应为 There are）、p5 \"acccessed\"（应为 accessed）",
+    "TLB shootdowns 译作「TLB 击落」，属常见译法，可复核",
+    "p5 MySQL LRU-2 近似一段的 old list / young queue 为 MySQL 术语，保留英文，可复核"
+  ]
+}

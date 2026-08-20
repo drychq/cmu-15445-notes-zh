@@ -1,0 +1,24 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 4,
+  "new_terms": [
+    {"en": "execution schedule", "zh": "执行调度"},
+    {"en": "serial schedule", "zh": "串行调度"},
+    {"en": "serializable schedule", "zh": "可串行化调度"},
+    {"en": "equivalent schedules", "zh": "等价调度"},
+    {"en": "conflict equivalent", "zh": "冲突等价"},
+    {"en": "view equivalent", "zh": "视图等价"},
+    {"en": "dependency graph (precedence graph)", "zh": "依赖图（优先图）"},
+    {"en": "integrity constraint", "zh": "完整性约束"},
+    {"en": "temporary / permanent inconsistency", "zh": "暂时不一致 / 永久不一致"},
+    {"en": "pessimistic / optimistic (concurrency control)", "zh": "悲观 / 乐观（并发控制）"},
+    {"en": "torn update", "zh": "撕裂更新"}
+  ],
+  "issues": [
+    "原文拼写错误（compelting、succesfully、that is is）按正确含义翻译，未保留错拼",
+    "torn update 译作「撕裂更新」为本篇新定译法，可人工复核",
+    "Universe of Schedules 的包含关系公式按原文英文标识符原样保留，未译成中文集合名"
+  ]
+}

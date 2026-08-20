@@ -1,0 +1,24 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 5,
+  "images_used": 1,
+  "new_terms": [
+    {"en": "lock manager", "zh": "锁管理器"},
+    {"en": "lock table (lock-table)", "zh": "锁表"},
+    {"en": "precedence graph", "zh": "优先图"},
+    {"en": "Strong Strict 2PL", "zh": "强严格 2PL"},
+    {"en": "Rigorous 2PL", "zh": "刚性 2PL（保留英文）"},
+    {"en": "victim (transaction)", "zh": "牺牲者（事务）"},
+    {"en": "savepoint", "zh": "保存点"},
+    {"en": "lock hierarchy", "zh": "锁层次"},
+    {"en": "Intention-Shared (IS)", "zh": "意向共享（IS）"},
+    {"en": "Intention-Exclusive (IX)", "zh": "意向排他（IX）"},
+    {"en": "Shared+Intention-Exclusive (SIX)", "zh": "共享+意向排他（SIX）"},
+    {"en": "read-modify-write", "zh": "读-改-写"}
+  ],
+  "issues": [
+    "图 1 在原 PDF 中是第 3 页顶部的浮动图（从中间隔断了「死锁检测」一段），译文按语义放在第 2 节「调度全集」小节的包含关系链之后，未按物理页位置放置",
+    "第 4 节原句 the one-write lock couldn't grab any of the tuple locks 指代含糊，译文按上下文理解为「只写一个值的事务的锁请求抢不到元组锁」并保留英文原词 one-write lock，建议人工复核"
+  ]
+}

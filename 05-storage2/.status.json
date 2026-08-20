@@ -1,0 +1,23 @@
+{
+  "status": "done",
+  "pages": 3,
+  "chunks": 3,
+  "images_used": 0,
+  "new_terms": [
+    {"en": "tuple-oriented storage", "zh": "面向元组的存储"},
+    {"en": "slot array", "zh": "槽数组"},
+    {"en": "MemTable", "zh": "MemTable（保留英文）"},
+    {"en": "SSTable", "zh": "SSTable（保留英文）"},
+    {"en": "SummaryTable", "zh": "SummaryTable（保留英文）"},
+    {"en": "log-structured file system (LSFS)", "zh": "日志结构文件系统（LSFS）"},
+    {"en": "log-structured merge tree (LSM Tree)", "zh": "日志结构合并树（LSM 树）"},
+    {"en": "compaction", "zh": "压实"},
+    {"en": "universal compaction", "zh": "通用压实（Universal Compaction）"},
+    {"en": "level compaction", "zh": "层级压实（Level Compaction）"},
+    {"en": "write amplification", "zh": "写放大"},
+    {"en": "append-only", "zh": "仅追加"},
+    {"en": "fragmentation", "zh": "碎片化"},
+    {"en": "cursor", "zh": "游标"}
+  ],
+  "issues": []
+}

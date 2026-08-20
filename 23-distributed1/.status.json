@@ -1,0 +1,30 @@
+{
+  "status": "done",
+  "pages": 5,
+  "chunks": 6,
+  "images_used": 5,
+  "new_terms": [
+    {"en": "shared everything", "zh": "共享一切"},
+    {"en": "fault tolerance", "zh": "容错"},
+    {"en": "scalability", "zh": "可扩展性"},
+    {"en": "data transparency", "zh": "数据透明性"},
+    {"en": "data lake", "zh": "数据湖"},
+    {"en": "serverless", "zh": "无服务器（serverless）"},
+    {"en": "naive data partitioning", "zh": "朴素数据分区"},
+    {"en": "vertical / horizontal partitioning", "zh": "垂直分区 / 水平分区"},
+    {"en": "partitioning key", "zh": "分区键"},
+    {"en": "physical partitioning", "zh": "物理分区"},
+    {"en": "rendezvous hashing (Highest-Random Weight hashing)", "zh": "会合哈希（最高随机权重哈希）"},
+    {"en": "replication factor", "zh": "复制因子"},
+    {"en": "single-node / distributed transaction", "zh": "单节点事务 / 分布式事务"},
+    {"en": "centralized / decentralized coordinator", "zh": "中心化 / 去中心化协调者"},
+    {"en": "middleware", "zh": "中间件"},
+    {"en": "leader node", "zh": "领导者节点"},
+    {"en": "federated database", "zh": "联邦数据库"},
+    {"en": "connector", "zh": "连接器"}
+  ],
+  "issues": [
+    "原文若干笔误（'more efficient then'、'a specific partitioning'、'paritions'）按正确含义翻译",
+    "第 5 节首段原文被页分隔且图 5 插在句中，译文合并断句后将图 5 置于该段之后（原版式位置）"
+  ]
+}
